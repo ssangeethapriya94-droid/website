@@ -1,0 +1,15 @@
+.products{
+    width: 90vw;
+    display: flex;
+   
+     flex-wrap: wrap;
+    margin: 10px auto;
+    padding: 20px auto;
+    gap: 20px;
+    justify-content: center; 
+    
+}
+.pro{
+    flex-grow: 1;
+    gap: 20px;
+}
